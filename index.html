@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack Pro | Jabir Jamal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><i class="fas fa-bolt"></i> FIT<span>TRACK</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Dashboard</a></li>
+                <li><a href="#about">Developer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <div class="container">
+            <div class="main-grid">
+                <section class="card">
+                    <h3><i class="fas fa-plus-circle"></i> Log Activity</h3>
+                    <form id="fitForm">
+                        <div class="input-box">
+                            <label>Exercise Name</label>
+                            <input type="text" id="actName" placeholder="Running..." required>
+                        </div>
+                        <div class="input-box">
+                            <label>Calories</label>
+                            <input type="number" id="actCal" placeholder="kcal" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Save Entry</button>
+                    </form>
+                </section>
+
+                <section class="card">
+                    <h3><i class="fas fa-chart-area"></i> Progress Chart</h3>
+                    <canvas id="fitnessChart"></canvas>
+                </section>
+            </div>
+            <div id="activityList" class="list-container"></div>
+        </div>
+    </main>
+
+    <section id="about">
+        <h2 class="section-title">About Developer</h2>
+        <div class="about-card">
+            <div class="card-inner">
+                <div class="front">
+                    <img src="jaabir.jpeg" alt="Jabir Jamal">
+                    <div class="glass-label">Jabir Jamal Barrow</div>
+                </div>
+                <div class="back">
+                    <h3>Jabir Jamal Barrow</h3>
+                    <div class="badge">ID: C5240029</div>
+                    <p><strong>Class:</strong> CM241</p><br>
+                    <p><strong>Professor:</strong> Jamila Hassan Mohamed</p> <br>
+                    <div class="skills">
+                        <span>JS</span><span>CSS</span><span>DOM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FitTrack | Jabir Jamal Barrow | C5240029</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
